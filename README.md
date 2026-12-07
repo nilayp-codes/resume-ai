@@ -11,11 +11,11 @@ A full-stack SaaS resume builder with live preview, multiple professional templa
 
 ## 📸 Screenshots
 
-> _Screenshots — run the app locally to see the UI_
+> 🔗 **Live demo:** [resume-ai-navy-omega.vercel.app](https://resume-ai-navy-omega.vercel.app)
 
 | Landing Page | Dashboard | Resume Builder | PDF Output |
 |---|---|---|---|
-| _(screenshot)_ | _(screenshot)_ | _(screenshot)_ | _(screenshot)_ |
+| ![Landing Page](docs/screenshots/landing.jpg) | ![Dashboard](docs/screenshots/dashboard.jpg) | ![Resume Builder](docs/screenshots/resume-builder.jpg) | ![PDF Output](docs/screenshots/pdf-output.jpg) |
 
 ---
 
